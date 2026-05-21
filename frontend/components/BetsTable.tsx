@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { Loader2, Trophy, Clock, AlertCircle } from "lucide-react";
 import { useBets, useResolveBet, useFootballBetsContract } from "@/lib/hooks/useFootballBets";
 import { useWallet } from "@/lib/genlayer/wallet";
@@ -54,6 +55,9 @@ export function BetsTable() {
               Please set <code className="bg-muted px-1 py-0.5 rounded text-xs">NEXT_PUBLIC_CONTRACT_ADDRESS</code> in your .env file.
             </p>
           </div>
+          <Button asChild variant="gradient">
+            <Link href="/setup">Open setup guide</Link>
+          </Button>
         </div>
       </div>
     );
