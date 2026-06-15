@@ -141,3 +141,6 @@ For detailed information, see our [documentation](https://docs.genlayer.com/).
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## Contributor Notes
+Tested deployment using GenLayer Studio and verified contract execution in Leader mode. Initial exploration completed.
